@@ -1,6 +1,6 @@
 cask "toctoc" do
-  version "0.2.0"
-  sha256 "c0fba74e2f26e0b7cb00271103036c51e71d9e1c59e7837a597e9c7461cfb6a0"
+  version "0.3.0"
+  sha256 "7044ca62644d15e843c3c3091030f161c65437f0179686a688c6e8594e449426"
 
   url "https://github.com/rock3r/toctoc/releases/download/v#{version}/TocToc-#{version}.zip"
   name "TocToc"
@@ -20,8 +20,10 @@ cask "toctoc" do
   uninstall quit: "dev.sebastiano.toctoc"
 
   zap trash: [
+    "~/Library/Application Support/dev.sebastiano.toctoc",
     "~/Library/Caches/dev.sebastiano.toctoc",
     "~/Library/HTTPStorages/dev.sebastiano.toctoc",
+    "~/Library/HTTPStorages/dev.sebastiano.toctoc.binarycookies",
     "~/Library/Preferences/dev.sebastiano.toctoc.plist",
   ]
 end
