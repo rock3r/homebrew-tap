@@ -1,6 +1,6 @@
 cask "headroom-quotas" do
-  version "1.7.0"
-  sha256 "7622658d778552f83c0b2e050c07ed1f447740777dee7cc57181ebe37b3d8d95"
+  version "1.8.0"
+  sha256 "d80b0a53bcce1566974d7734b8756a52c04d483e61b3f3961ccafa9820f8cbd3"
 
   url "https://github.com/rock3r/headroom/releases/download/v#{version}/headroom-mac-#{version}.zip"
   name "Headroom"
